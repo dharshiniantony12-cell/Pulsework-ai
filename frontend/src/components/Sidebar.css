@@ -1,0 +1,49 @@
+
+.sidebar {
+  width: 230px;
+  min-height: 100vh;
+  background: #1e293b;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+/* Project title */
+.sidebar-title {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* Navigation menu */
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Navigation links */
+.sidebar-link {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 7px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.sidebar-link:hover {
+  background: #334155;
+  color: white;
+}
+
+/* Active page */
+.sidebar-link.active {
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+}

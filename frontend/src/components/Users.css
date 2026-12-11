@@ -1,0 +1,86 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.users-container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.users-container h1 {
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+.users-container h2 {
+  color: #334155;
+  margin-bottom: 15px;
+}
+
+.user-form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.user-form input,
+.user-form select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  flex: 1;
+  min-width: 150px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.users-table th,
+.users-table td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.users-table th {
+  background: #1e293b;
+  color: white;
+}
+
+.users-table tr:hover {
+  background: #f1f5f9;
+}
+
+.edit-btn {
+  background: #16a34a;
+  margin-right: 8px;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
