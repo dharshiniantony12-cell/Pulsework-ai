@@ -128,13 +128,15 @@ io.on("connection", (socket) => {
 });
 
 // MongoDB connection and server start
+const port = process.env.PORT || 3000;
+
 mongoose.connect(process.env.MONGO_URL)
     .then(() => {
 
         logger.info("MongoDB connected successfully");
 
-        server.listen(3000, () => {
-            logger.info("PulseWorks AI API running at http://localhost:3000");
+        server.listen(port, () => {
+            logger.info(`PulseWorks AI API running on port ${port}`);
         });
 
     })
